@@ -1,4 +1,4 @@
-# Exercism Solutions
+# Exercism Solutions  
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Exercism-00b894?style=for-the-badge&logo=exercism&logoColor=white" alt="Exercism">
@@ -9,7 +9,7 @@
 This repository contains my solutions to various coding exercises and tracks on [Exercism](https://exercism.org). Exercism is a platform that helps developers level up their coding skills through practice and mentorship across multiple programming languages.
 
 
----
+--- 
 
 ## Repository Structure
 
